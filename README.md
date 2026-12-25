@@ -158,3 +158,33 @@ choir, bells, glockenspiel, reverb vocals, ambient intro, piano intro, soft intr
 - Wenn Suno nur Rock ohne Hardstyle-Kick liefert: "hardstyle" an den Anfang setzen und "reverse bass kick" doppelt nennen.
 - Wenn die Screams fehlen: im Lyrics-Feld vor die Strophen zusätzlich "[Screaming]" schreiben.
 - Mehrere Generierungen probieren; die Mischung aus Kick und Gitarre gelingt nicht bei jeder.
+
+---
+
+## 7. Prompt v2 nach der Skyfire-Messung (25.12.2026)
+
+Skyfire (Favorit) gemessen: nie leise, Spannung nur dadurch, dass der Bass vor jedem Drop 2–4 Sekunden komplett wegfällt und dann zurückknallt; unter 3 Minuten; der lauteste Moment liegt kurz vor Schluss. Das übernimmt Overload jetzt bewusst. Details: analysen/skyfire-messung.md.
+
+**Style (v2):**
+
+```
+hardstyle, metalcore, 155 bpm, D minor, short song under 3 minutes, no intro, no fade-in, starts at full energy, constant high energy, bass and kick cut out completely for two bars before every drop then slam back in, rising riser before each drop, distorted reverse bass hardstyle kicks, heavy drop D electric guitar riffs, guitar chugs locked to the kick, rawstyle screech lead, aggressive male metalcore screams in verses, powerful clean male vocals in chorus, dry close vocals, no reverb, final drop is the hardest and loudest part, hard ending
+```
+
+**Ausschließen:** wie in Abschnitt 6.
+
+**Lyrics-Feld:** Text aus Abschnitt 3, aber vor jedem Drop eine Pause-Anweisung, und Strophe 2 + zweiter Refrain fallen weg, damit der Song unter 3 Minuten bleibt:
+
+```
+[Cold Open: full energy, guitar riff, hardstyle kick, scream]
+[Verse 1: screamed vocals, guitar chugs]
+[Pre-Chorus: rapped vocals, riser]
+[Chorus: clean powerful male vocals, guitar wall]
+[Pre-Drop: MC shout, bass cuts out, silence]
+[Drop: hardstyle reverse bass, guitar chugs, screech lead, instrumental]
+[Breakdown: heavy metalcore breakdown, full volume]
+[Build: snare roll, tremolo guitar, riser, bass cuts out]
+[Drop 2: rawstyle zaag kicks, hardest part, instrumental]
+[Final Chorus: over full kick]
+[End: hard stop]
+```
